@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "mozark": {
-      "url": "https://mcp.mozark.ai/mcp"
+      "serverUrl": "https://mcp.mozark.ai/mcp"
     }
   }
 }
