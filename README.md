@@ -11,8 +11,6 @@ Test case management, AI test generation, real-device execution, and device auto
 #### Grounded in your real app
 Upload screenshots, PRDs, and requirement docs so every AI-generated test case is grounded in what your product actually looks like and does.
 
-[![Watch the demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
-
 ## ⚡ One-Click Setup
 
 Mozark is a **remote MCP server** — no Node.js, no local install, nothing to keep updated. Click a button, or point any Streamable-HTTP client at the URL below.
@@ -133,6 +131,12 @@ Then run `/mcp` inside a session and choose **Mozark** to authenticate.
 ```bash
 codex mcp add mozark --url https://mcp.mozark.ai/mcp
 ```
+
+**Google Antigravity** — install the Mozark plugin straight from this repo:
+```bash
+agy plugin install https://github.com/mozarkai/mcp-server
+```
+Then sign in to Mozark when prompted.
 
 After connecting, sign in and authorize access to your Mozark workspace. Verify with: *"Are you connected to Mozark? Show me my active context."*
 
