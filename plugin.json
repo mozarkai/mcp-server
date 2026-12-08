@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mozark",
+  "displayName": "Mozark",
+  "description": "Generate, run, and debug app tests on real Android and iOS devices, manage test cases, and get AI root-cause analysis on failures.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Mozark",
+    "url": "https://mozark.ai"
+  },
+  "homepage": "https://mozark.ai",
+  "repository": "https://github.com/mozarkai/mcp-server",
+  "license": "MIT",
+  "keywords": ["testing", "test-automation", "qa", "mobile-testing", "appium", "playwright", "test-management"],
+  "suggestedPrompts": [
+    "Generate test cases for my app's login flow",
+    "Run my smoke test plan on a free Android device",
+    "Why did my last test run fail?"
+  ]
+}
