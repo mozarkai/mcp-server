@@ -3,7 +3,7 @@
   "name": "mozark",
   "displayName": "Mozark",
   "description": "Generate, run, and debug app tests on real Android and iOS devices, manage test cases, and get AI root-cause analysis on failures.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.png",
   "author": {
     "name": "Mozark",
@@ -14,8 +14,8 @@
   "license": "MIT",
   "keywords": ["testing", "test-automation", "qa", "mobile-testing", "appium", "playwright", "test-management"],
   "suggestedPrompts": [
-    "Generate test cases for my app's login flow",
-    "Run my smoke test plan on a free Android device",
-    "Why did my last test run fail?"
+    "Sign in to Mozark and show my active project",
+    "Use Mozark to generate test cases for my app's login flow",
+    "Why did my last Mozark test run fail?"
   ]
 }
